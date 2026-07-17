@@ -1,0 +1,4 @@
+sensor,original_missing,sentinel_values_removed,implausible_vwc_removed,final_valid_vwc
+sensor_10cm_raw,12,14,0,2158
+sensor_30cm_raw,12,13,0,2159
+sensor_50cm_raw,12,14,0,2158

@@ -1,0 +1,5 @@
+variable_1,variable_2,method,n,correlation
+all_depth_mean_vwc,rainfall_mm,Pearson,91,0.5273570971851728
+all_depth_mean_vwc,temperature_c,Pearson,91,0.18719886659594911
+shallow_mean_vwc,rainfall_mm,Pearson,91,0.5694103732865141
+deep_mean_vwc,rainfall_mm,Pearson,91,0.4141571680919473

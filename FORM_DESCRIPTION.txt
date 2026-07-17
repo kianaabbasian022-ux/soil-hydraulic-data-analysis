@@ -1,0 +1,7 @@
+Suggested short description for the screening form:
+
+This public repository presents a reproducible Python workflow for processing
+soil-moisture sensor data. It demonstrates data validation, sentinel-value
+handling, sensor calibration, physical plausibility checks, temporal aggregation,
+quality-assurance reporting, correlation analysis, and scientific visualization.
+The public dataset is synthetic and does not contain confidential research data.
